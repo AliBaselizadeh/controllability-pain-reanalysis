@@ -1,0 +1,6 @@
+pystan==3.14.0
+arviz>=0.17
+numpy
+pandas
+scipy
+matplotlib

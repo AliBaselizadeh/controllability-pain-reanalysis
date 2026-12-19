@@ -1,0 +1,42 @@
+{
+ "1": {
+  "sd_P_minus_C": [
+   0.737,
+   -0.065,
+   1.541
+  ],
+  "sd_C_mean": 7.42,
+  "sd_P_mean": 8.15,
+  "sd_detr_P_minus_C": [
+   0.916,
+   0.205,
+   1.63
+  ],
+  "sd_detr_C_mean": 6.58,
+  "sd_detr_P_mean": 7.5,
+  "abs_slope_c": 0.791,
+  "abs_slope_p": 0.512,
+  "abs_slope_u": 0.681,
+  "n_subs": 54
+ },
+ "2": {
+  "sd_P_minus_C": [
+   0.839,
+   0.133,
+   1.55
+  ],
+  "sd_C_mean": 8.38,
+  "sd_P_mean": 9.22,
+  "sd_detr_P_minus_C": [
+   0.897,
+   0.163,
+   1.62
+  ],
+  "sd_detr_C_mean": 7.47,
+  "sd_detr_P_mean": 8.37,
+  "abs_slope_c": 0.955,
+  "abs_slope_p": 0.828,
+  "abs_slope_u": 0.968,
+  "n_subs": 59
+ }
+}

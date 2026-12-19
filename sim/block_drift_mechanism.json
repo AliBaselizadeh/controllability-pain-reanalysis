@@ -1,0 +1,122 @@
+[
+ {
+  "true_CP_diff": 0.0,
+  "tau": 0,
+  "sigma": 10.0,
+  "N_cells": 177,
+  "dLOO_mean": -90.2,
+  "dLOO_sd": 10.6,
+  "P_sep_wins_LOO": 0.0,
+  "P_sep_wins_LOO_by2SE": 0.0,
+  "dBlock_mean": -202.8,
+  "P_sep_wins_block": 0.0
+ },
+ {
+  "true_CP_diff": 0.0,
+  "tau": 3,
+  "sigma": 10.0,
+  "N_cells": 177,
+  "dLOO_mean": -55.8,
+  "dLOO_sd": 13.9,
+  "P_sep_wins_LOO": 0.0,
+  "P_sep_wins_LOO_by2SE": 0.0,
+  "dBlock_mean": -255.2,
+  "P_sep_wins_block": 0.0
+ },
+ {
+  "true_CP_diff": 0.0,
+  "tau": 5,
+  "sigma": 10.0,
+  "N_cells": 177,
+  "dLOO_mean": -3.5,
+  "dLOO_sd": 18.9,
+  "P_sep_wins_LOO": 0.416,
+  "P_sep_wins_LOO_by2SE": 0.007,
+  "dBlock_mean": -334.1,
+  "P_sep_wins_block": 0.0
+ },
+ {
+  "true_CP_diff": 0.0,
+  "tau": 7,
+  "sigma": 10.0,
+  "N_cells": 177,
+  "dLOO_mean": 58.9,
+  "dLOO_sd": 24.5,
+  "P_sep_wins_LOO": 0.994,
+  "P_sep_wins_LOO_by2SE": 0.688,
+  "dBlock_mean": -430.7,
+  "P_sep_wins_block": 0.0
+ },
+ {
+  "true_CP_diff": 0.0,
+  "tau": 9,
+  "sigma": 10.0,
+  "N_cells": 177,
+  "dLOO_mean": 124.0,
+  "dLOO_sd": 29.9,
+  "P_sep_wins_LOO": 1.0,
+  "P_sep_wins_LOO_by2SE": 0.997,
+  "dBlock_mean": -528.8,
+  "P_sep_wins_block": 0.0
+ },
+ {
+  "true_CP_diff": 3.0,
+  "tau": 0,
+  "sigma": 10.0,
+  "N_cells": 177,
+  "dLOO_mean": -48.8,
+  "dLOO_sd": 14.2,
+  "P_sep_wins_LOO": 0.001,
+  "P_sep_wins_LOO_by2SE": 0.0,
+  "dBlock_mean": -139.7,
+  "P_sep_wins_block": 0.0
+ },
+ {
+  "true_CP_diff": 3.0,
+  "tau": 3,
+  "sigma": 10.0,
+  "N_cells": 177,
+  "dLOO_mean": -17.8,
+  "dLOO_sd": 17.0,
+  "P_sep_wins_LOO": 0.14,
+  "P_sep_wins_LOO_by2SE": 0.001,
+  "dBlock_mean": -199.2,
+  "P_sep_wins_block": 0.0
+ },
+ {
+  "true_CP_diff": 3.0,
+  "tau": 5,
+  "sigma": 10.0,
+  "N_cells": 177,
+  "dLOO_mean": 28.9,
+  "dLOO_sd": 21.8,
+  "P_sep_wins_LOO": 0.909,
+  "P_sep_wins_LOO_by2SE": 0.218,
+  "dBlock_mean": -288.2,
+  "P_sep_wins_block": 0.0
+ },
+ {
+  "true_CP_diff": 3.0,
+  "tau": 7,
+  "sigma": 10.0,
+  "N_cells": 177,
+  "dLOO_mean": 86.2,
+  "dLOO_sd": 26.6,
+  "P_sep_wins_LOO": 1.0,
+  "P_sep_wins_LOO_by2SE": 0.936,
+  "dBlock_mean": -392.6,
+  "P_sep_wins_block": 0.0
+ },
+ {
+  "true_CP_diff": 3.0,
+  "tau": 9,
+  "sigma": 10.0,
+  "N_cells": 177,
+  "dLOO_mean": 145.9,
+  "dLOO_sd": 31.8,
+  "P_sep_wins_LOO": 1.0,
+  "P_sep_wins_LOO_by2SE": 1.0,
+  "dBlock_mean": -501.4,
+  "P_sep_wins_block": 0.0
+ }
+]

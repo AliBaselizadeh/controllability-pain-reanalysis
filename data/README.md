@@ -1,0 +1,2 @@
+Place `copain_data_clean_study_1.txt` and `copain_data_clean_study_2.txt` here, or run `python get_data.py` from the repository root.
+Source: Habermann, M. (2025). Controllability changes pain perception by increasing the precision of expectations (Data). G-Node. https://doi.org/10.12751/g-node.fpwjn2 (repository: https://gin.g-node.org/mahabermann/copain_data). Licence: CC BY-NC-SA 4.0. The files are not included in this repository.

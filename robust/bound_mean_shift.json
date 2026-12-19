@@ -1,0 +1,80 @@
+{
+ "study2_published_SD": {
+  "5": {
+   "censored": -0.386,
+   "truncated": -0.837
+  },
+  "10": {
+   "censored": -0.27,
+   "truncated": -0.725
+  },
+  "15": {
+   "censored": -0.149,
+   "truncated": -0.539
+  },
+  "50": {
+   "censored": 0.0,
+   "truncated": 0.0
+  },
+  "70": {
+   "censored": 0.006,
+   "truncated": 0.058
+  },
+  "75": {
+   "censored": 0.022,
+   "truncated": 0.157
+  }
+ },
+ "study1_published_SD": {
+  "5": {
+   "censored": -0.125,
+   "truncated": -0.274
+  },
+  "10": {
+   "censored": -0.082,
+   "truncated": -0.23
+  },
+  "15": {
+   "censored": -0.04,
+   "truncated": -0.159
+  },
+  "50": {
+   "censored": -0.0,
+   "truncated": 0.0
+  },
+  "70": {
+   "censored": 0.001,
+   "truncated": 0.01
+  },
+  "75": {
+   "censored": 0.004,
+   "truncated": 0.034
+  }
+ },
+ "study2_block_adjusted": {
+  "5": {
+   "censored": -0.456,
+   "truncated": -1.019
+  },
+  "10": {
+   "censored": -0.277,
+   "truncated": -0.821
+  },
+  "15": {
+   "censored": -0.121,
+   "truncated": -0.522
+  },
+  "50": {
+   "censored": 0.0,
+   "truncated": 0.0
+  },
+  "70": {
+   "censored": 0.002,
+   "truncated": 0.019
+  },
+  "75": {
+   "censored": 0.009,
+   "truncated": 0.081
+  }
+ }
+}

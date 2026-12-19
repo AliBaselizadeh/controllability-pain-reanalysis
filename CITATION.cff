@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and the original study."
+title: "controllability-pain-reanalysis: code for a reanalysis of Habermann and Büchel (2025)"
+authors:
+  - family-names: Hakimjavadi
+    given-names: Amir
+    orcid: "https://orcid.org/0009-0000-3117-6066"
+  - family-names: Baselizadeh
+    given-names: Ali
+    orcid: "https://orcid.org/0009-0008-0918-763X"
+license: MIT
+repository-code: "https://github.com/AliBaselizadeh/controllability-pain-reanalysis"
+references:
+  - type: article
+    authors:
+      - family-names: Habermann
+        given-names: Marie
+      - family-names: Büchel
+        given-names: Christian
+    title: "Controllability changes pain perception by increasing the precision of expectations"
+    journal: "Nature Communications"
+    volume: 16
+    start: 10113
+    year: 2025
+    doi: "10.1038/s41467-025-66038-7"
+  - type: data
+    authors:
+      - family-names: Habermann
+        given-names: Marie
+    title: "Controllability changes pain perception by increasing the precision of expectations (Data)"
+    publisher:
+      name: "G-Node"
+    year: 2025
+    doi: "10.12751/g-node.fpwjn2"
