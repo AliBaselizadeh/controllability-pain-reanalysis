@@ -1,0 +1,16 @@
+{
+  "title": "controllability-pain-reanalysis: code for a reanalysis of Habermann and Büchel (2025)",
+  "upload_type": "software",
+  "description": "Stan programs, analysis and simulation scripts, fit summaries with convergence diagnostics, and figure code for Hakimjavadi and Baselizadeh, 'Controllability, precision and block structure in pain ratings: a reanalysis of Habermann and Büchel (2025) with the authors' code and data'. The code is MIT-licensed. The original data (Habermann, 2025, https://doi.org/10.12751/g-node.fpwjn2, CC BY-NC-SA 4.0) are not included; outputs derived from them are shared under CC BY-NC-SA 4.0.",
+  "creators": [
+    {"name": "Hakimjavadi, Amir", "affiliation": "Universitat Rovira i Virgili", "orcid": "0009-0000-3117-6066"},
+    {"name": "Baselizadeh, Ali", "affiliation": "Università degli Studi di Milano", "orcid": "0009-0008-0918-763X"}
+  ],
+  "license": "MIT",
+  "keywords": ["pain", "controllability", "precision", "Bayesian model comparison", "cross-validation", "reanalysis", "Stan"],
+  "related_identifiers": [
+    {"identifier": "10.1038/s41467-025-66038-7", "relation": "isSupplementTo", "scheme": "doi"},
+    {"identifier": "10.12751/g-node.fpwjn2", "relation": "references", "scheme": "doi"},
+    {"identifier": "10.12751/g-node.1qbf71", "relation": "references", "scheme": "doi"}
+  ]
+}
