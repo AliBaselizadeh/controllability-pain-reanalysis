@@ -9,7 +9,7 @@
   "license": "MIT",
   "keywords": ["pain", "controllability", "precision", "Bayesian model comparison", "cross-validation", "reanalysis", "Stan"],
   "related_identifiers": [
-    {"identifier": "10.1038/s41467-025-66038-7", "relation": "isSupplementTo", "scheme": "doi"},
+    {"identifier": "10.1038/s41467-025-66038-7", "relation": "references", "scheme": "doi"},
     {"identifier": "10.12751/g-node.fpwjn2", "relation": "references", "scheme": "doi"},
     {"identifier": "10.12751/g-node.1qbf71", "relation": "references", "scheme": "doi"}
   ]
