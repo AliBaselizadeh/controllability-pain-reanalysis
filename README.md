@@ -1,5 +1,7 @@
 # controllability-pain-reanalysis
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25431894.svg)](https://doi.org/10.5281/zenodo.25431894)
+
 Code, fit summaries and figures for the paper:
 
 > Hakimjavadi, A., & Baselizadeh, A. (2026). *Controllability, precision and block structure in pain ratings: a reanalysis of Habermann and Büchel (2025) with the authors' code and data* [Manuscript submitted for publication].
